@@ -61,7 +61,7 @@ const workerConfig: WorkerConfig = {
       method: 'GET',
       target: 'https://www.xiaoyuerblog.de5.net',
       tooltip: 'This is a tooltip for this monitor',
-      statusPageLink: 'https://www.free-blog-xiaoyuer.ccwu.cc',
+      statusPageLink: 'https://www.xiaoyuerblog.de5.net',
     },
     {
       id: 'home_monitor',
