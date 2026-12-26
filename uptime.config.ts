@@ -11,7 +11,7 @@ const pageConfig: PageConfig = {
   // 显示在状态页头部的链接，可设置 `highlight` 为 `true` 以高亮显示
   links: [
     { link: 'https://github.com/AWAurora233', label: 'GitHub' },
-    { link: 'https://blog.xiaoyuer.us.ci', label: 'Blog' },
+    { link: 'https://blog.awaurora233.top', label: 'Blog' },
     { link: 'mailto:xiaoyuer2333@outlook.com', label: 'Email Me', highlight: true },
   ],
 }
@@ -22,17 +22,17 @@ const workerConfig: WorkerConfig = {
     // HTTP 监控示例
     {
       // `id` 必须唯一，若 `id` 保持不变，历史记录会被保留
-      id: 'blog_1',
+      id: 'blog_2',
       // `name` 用于状态页和通知消息中
-      name: '博客(主站)',
+      name: 'AWAurora233のBlog(主站)',
       // `method` 应为合法的 HTTP 方法
       method: 'GET',
       // `target` 为合法的 URL
-      target: 'https://blog.xiaoyuer.us.ci',
+      target: 'https://blog.awaurora233.top',
       // [可选] `tooltip` 仅在状态页中用于显示提示信息
       tooltip: 'This is a tooltip for this monitor',
       // [可选] `statusPageLink` 仅在状态页中用于生成可点击链接
-      statusPageLink: 'https://blog.xiaoyuer.us.ci',
+      statusPageLink: 'https://blog.awaurora233.top',
       // [可选] `expectedCodes` 是可接受的 HTTP 响应码数组，若未指定，默认为 2xx
       expectedCodes: [200],
       // [可选] `timeout` 超时时间（毫秒），若未指定，默认为 10000
@@ -56,12 +56,20 @@ const workerConfig: WorkerConfig = {
       // checkProxyFallback: true,
     },
     {
-      id: 'blog_2',
+      id: 'blog_1',
       name: '博客(备用)',
       method: 'GET',
-      target: 'https://www.xiaoyuerblog.de5.net',
+      target: 'https://blog.xiaoyuer.us.ci',
       tooltip: 'This is a tooltip for this monitor',
-      statusPageLink: 'https://www.xiaoyuerblog.de5.net',
+      statusPageLink: 'https://blog.xiaoyuer.us.ci',
+    },
+    {
+      id: 'homepage_monitor',
+      name: '个人主页(homepage)',
+      method: 'GET',
+      target: 'https://awaurora233.top',
+      tooltip: 'This is a tooltip for this monitor',
+      statusPageLink: 'https://awaurora233.top',
     },
     {
       id: 'home_monitor',
@@ -72,28 +80,20 @@ const workerConfig: WorkerConfig = {
       statusPageLink: 'https://www.xiaoyuer.us.ci',
     },
     {
-      id: 'homepage_monitor',
-      name: '个人主页(homepage)',
-      method: 'GET',
-      target: 'https://home.xiaoyuerblog.de5.net',
-      tooltip: 'This is a tooltip for this monitor',
-      statusPageLink: 'https://home.xiaoyuerblog.de5.net',
-    },
-        {
       id: 'EdgeOne-Random-Picture',
       name: 'EdgeOne随机图库',
       method: 'GET',
-      target: 'https://picture.xiaoyuerblog.de5.net',
+      target: 'https://picture.awaurora233.top',
       tooltip: 'This is a tooltip for this monitor',
-      statusPageLink: 'https://picture.xiaoyuerblog.de5.net',
+      statusPageLink: 'https://picture.awaurora233.top',
     },
     {
       id: 'pan_openlist',
       name: 'AWAurora233の网盘',
       method: 'GET',
-      target: 'https://pan.xiaoyuerblog.de5.net/api/public/settings',
+      target: 'https://pan.awaurora233.top/api/public/settings',
       tooltip: 'This is a tooltip for this monitor',
-      statusPageLink: 'https://pan.xiaoyuerblog.de5.net',
+      statusPageLink: 'https://pan.awaurora233.top',
       responseKeyword: 'allow_indexed', // 或 'site_title'、'version' 等 OpenList 设置接口必有的字段
     },
     {
